@@ -10,7 +10,7 @@ on:
 
 env:
   IMAGE: aaronkingtech/clo835-assignment2
-  VERSION: "0.2"
+  VERSION: "0.3"
 
 
 jobs:
